@@ -1,0 +1,22 @@
+Estando na sua pasta pessoal, digite:
+
+mkdir curso-backend
+cd curso-backend
+mkdir semana1 semana2 projetos
+cd semana1
+
+Linha por linha:
+
+mkdir curso-backend — cria a caixa principal do curso.
+cd curso-backend — entra nela.
+
+mkdir semana1 semana2 projetos — cria três caixas de uma vez, dentro da principal.
+cd semana1 — entra na caixa da semana 1. É aqui que vamos trabalhar hoje.
+
+Confira com ls: a pasta semana1 deve estar vazia, porque ainda não criamos nenhum arquivo.
+
+Palavras novas desta aula
+Repositório: é a pasta do projeto quando ela está sendo vigiada pelo Git. Pense: pasta comum vira "pasta com álbum" depois que você liga o Git nela.
+Commit: uma fotografia salva do projeto, com uma legenda dizendo o que mudou.
+Push: enviar suas fotografias do computador para o GitHub. Push significa "empurrar".
+README: um arquivo de texto que explica o projeto para quem chega. É a placa na porta da loja.
